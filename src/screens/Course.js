@@ -78,8 +78,8 @@ const Course = () => {
       <ScrollView showsVerticalScrollIndicator={false}>
         <View style={styles.courseListView}>
           {courseData.map(item => (
-            <TouchableOpacity    
-            key={item.id} style={[styles.courseCard, { backgroundColor: item.bg }]} onPress={() => handleCoursePress(item)}>
+            <TouchableOpacity
+              key={item.id} style={[styles.courseCard, { backgroundColor: item.bg }]} onPress={() => handleCoursePress(item)}>
               <Image source={item.image} style={styles.courseImage} />
               <Text style={styles.courseTitle}>{item.title}</Text>
             </TouchableOpacity>

@@ -78,7 +78,7 @@ const Home = () => {
 
   return (
     <SafeAreaView style={styles.container}>
-      <StatusBar barStyle="dark-content" backgroundColor="#fff" />
+      <StatusBar barStyle="dark-content"  />
 
       <ScrollView contentContainerStyle={styles.scrollContent}>
 
@@ -180,7 +180,7 @@ const Home = () => {
         <View style={styles.schoolcardWrapper} >
           <TouchableOpacity onPress={() => navigation.navigate("Educationalpartners")} style={styles.schoolcard}>
             <Image source={require('../assets/Image/image.png')} style={styles.boxImg} />
-            <Text style={styles.boxText}>Educational Partners</Text>
+            <Text style={styles.boxText}>Academic Partners</Text>
           </TouchableOpacity>
 
           <TouchableOpacity onPress={() => navigation.navigate("ExpertTips")} style={styles.schoolcard2}>

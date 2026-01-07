@@ -12,15 +12,25 @@ import Educationalpartners from '../screens/Educationalpartners';
 import RML from '../screens/RML';
 import BookYour from '../screens/BookYour';
 import Career from '../screens/Career';
+import Name from '../screens/Name';
+import EmailId from '../screens/EmailId';
+import Mobile from '../screens/Mobile';
+import Location from '../screens/Location';
+import Login from '../screens/Login';
 
 
 
 const Stack = createNativeStackNavigator();
 
- const RootNavigation =()=> {
+const RootNavigation = () => {
   return (
     <NavigationContainer>
       <Stack.Navigator>
+        <Stack.Screen
+          name="Name"
+          component={Name}
+          options={{ headerShown: false }}
+        /> 
         <Stack.Screen
           name="TabNavigation"
           component={TabNavigation}
@@ -36,17 +46,17 @@ const Stack = createNativeStackNavigator();
           component={Course}
           options={{ headerShown: false }}
         />
-         <Stack.Screen
+        <Stack.Screen
           name="Animation"
           component={Animation}
           options={{ headerShown: false }}
         />
-          <Stack.Screen
+        <Stack.Screen
           name="DAnimation"
           component={DAnimation}
           options={{ headerShown: false }}
         />
-         <Stack.Screen
+        <Stack.Screen
           name="Educational"
           component={Educational}
           options={{ headerShown: false }}
@@ -56,7 +66,7 @@ const Stack = createNativeStackNavigator();
           component={ExpertTips}
           options={{ headerShown: false }}
         />
-         <Stack.Screen
+        <Stack.Screen
           name="Educationalpartners"
           component={Educationalpartners}
           options={{ headerShown: false }}
@@ -66,22 +76,36 @@ const Stack = createNativeStackNavigator();
           component={RML}
           options={{ headerShown: false }}
         />
-          <Stack.Screen
+        <Stack.Screen
           name="BookYour"
           component={BookYour}
           options={{ headerShown: false }}
         />
-         <Stack.Screen
+        <Stack.Screen
           name="Career"
           component={Career}
           options={{ headerShown: false }}
         />
-
-
-       
-         
-      
-      
+       <Stack.Screen
+          name="EmailId"
+          component={EmailId}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Mobile"
+          component={Mobile}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Location"
+          component={Location}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Login"
+          component={Login}
+          options={{ headerShown: false }}
+        />
       </Stack.Navigator>
     </NavigationContainer>
   );
